@@ -1,0 +1,21 @@
+/* Mengatur tampilan input readonly */
+input[readonly] {
+    background-color: #f8f9fa;
+    /* Atur warna latar belakang yang lebih ringan */
+    color: #495057;
+    /* Atur warna teks yang lebih gelap */
+    border: 1px solid #ced4da;
+    /* Atur border yang sama seperti input aktif */
+    cursor: not-allowed;
+    /* Ubah kursor menjadi not-allowed */
+}
+
+input.form-control[readonly] {
+    background-color: #f8f9fa00 !important;
+    /* Menambahkan !important */
+    color: #000000 !important;
+    /* Menambahkan !important */
+    cursor: not-allowed !important;
+    /* Menambahkan !important */
+    opacity: 0.9 !important;
+}

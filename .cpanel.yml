@@ -1,0 +1,20 @@
+---
+deployment:
+  tasks:
+    - export DEPLOYPATH=/home/siakad/public_html/
+    - /bin/rsync -av --delete \
+        --exclude='.git' \
+        --exclude='.cpanel.yml' \
+        --exclude='application/config/database.php' \
+        --exclude='application/config/config.php' \
+        --exclude='application/logs' \
+        --exclude='application/cache' \
+        --exclude='application/session' \
+        --exclude='uploads' \
+        --exclude='assets/doc' \
+        --exclude='assets/profile' \
+        --exclude='assets/rps' \
+        --exclude='bpi' \
+        --exclude='vendor' \
+        ./ $DEPLOYPATH
+    - cd $DEPLOYPATH && /opt/cpanel/composer/bin/composer install --no-dev --optimize-autoloader --no-interaction

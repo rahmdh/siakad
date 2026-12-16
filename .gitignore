@@ -1,0 +1,58 @@
+# ===== OS & IDE =====
+.DS_Store
+Thumbs.db
+.idea/*
+.vscode/
+/nbproject/
+*.tmlanguage.cache
+*.tmPreferences.cache
+*.stTheme.cache
+*.sublime-workspace
+*.sublime-project
+
+# ===== CodeIgniter: cache, log, session =====
+application/cache/*
+!application/cache/index.html
+
+application/logs/*
+!application/logs/index.html
+
+application/session/*
+!application/session/index.html
+
+!application/*/.htaccess
+
+# ===== Config sensitif (jangan di-commit) =====
+application/config/database.php
+application/config/config.php
+
+# ===== SENSITIF: file host-to-host bank =====
+/bpi/
+/bpi_dev/
+
+# ===== Upload user (data hidup, hanya ada di server) =====
+/uploads/*
+!/uploads/index.html
+/assets/doc/*
+!/assets/doc/index.html
+/assets/profile/*
+!/assets/profile/index.html
+/assets/rps/*
+!/assets/rps/index.html
+
+# ===== File sementara =====
+.tmp.driveupload/
+assets/admin/tmp/
+
+# ===== Dependency =====
+/vendor/
+# composer.lock SENGAJA tidak di-ignore
+
+# ===== Bawaan repo CI3 (aman dibiarkan) =====
+tests/mocks/database/ci_test.sqlite
+user_guide_src/build/*
+user_guide_src/cilexer/build/*
+user_guide_src/cilexer/dist/*
+user_guide_src/cilexer/pycilexer.egg-info/*
+/tests/tests/
+/tests/results/
